@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<h1>Employee Registration Form</h1>
+<form action="saveEmployee.jsp" method="post">
+<table border="1">
+<tr>
+<td>Enter the Name:</td>
+<td><input type="text" name="empName"></td>
+</tr>
+<tr>
+<td>Enter the Password:</td>
+<td><input type="password" name="empPassword"></td>
+</tr>
+<tr>
+<td>Enter the EmailId:</td>
+<td><input type="email" name="empEmail"></td>
+</tr>
+<tr>
+<td>Choose Gender</td>
+<td><input type="radio" name="gender" value="Male">MALE
+<input type="radio" name="gender" value="Female">FEMALE</td>
+</tr>
+<tr>
+<td>Select age group</td>
+<td><select name="ageGroup">
+<option value="" selected="selected">Select</option>
+<option value="21-25" >21-25</option>
+<option value="26-30" >26-30</option>
+<option value="31-35" >31-35</option>
+</select></td>
+</tr>
+<tr>
+<tr>
+<td><input type="checkbox" name="agree"/></td>
+<td>Agree on Term & Condition</td>
+</tr>
+<td></td>
+<td><input type="submit" value="Registration"></td>
+</tr>
+</table>
+
+</form>
+
+</body>
+</html>
